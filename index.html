@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#063457">
+  <title>HYDROS · Die Solarblüte</title>
+  <link rel="icon" type="image/svg+xml" href="./hydros.svg">
+  <script type="module" crossorigin src="./assets/index-ifQA1bRr.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-NMEa3I7y.js">
+  <link rel="modulepreload" crossorigin href="./assets/gltf-Bo4FLRts.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BTA3Z9B-.css">
+</head>
+<body>
+  <main id="world">
+    <canvas id="ocean" aria-label="Schwimmende Solarblüte" role="img"></canvas>
+    <div id="vignette"></div>
+    <div id="hud">
+      <header>
+        <div id="logo"><img alt="" src="./hydros.svg"><div>HYDROS<small id="era"></small></div></div>
+        <div id="resources"></div>
+        <div class="tools">
+          <button data-do="sound" class="circle" aria-label="Ton umschalten"></button>
+          <button data-panel="settings" class="circle" aria-label="Einstellungen" data-icon="settings"></button>
+        </div>
+      </header>
+      <nav id="nav" aria-label="Station">
+        <button data-panel="build"><i data-icon="hammer"></i>Ausbau<em></em></button>
+        <button data-panel="trade"><i data-icon="arrow-left-right"></i>Handel<em></em></button>
+        <button data-panel="lab"><i data-icon="flask-conical"></i>Labor<em></em></button>
+        <button data-panel="stats"><i data-icon="chart-no-axes-column"></i>Bilanz</button>
+      </nav>
+      <div id="viewtools">
+        <button data-panel="book" class="circle" aria-label="Logbuch" data-icon="book-open"></button>
+        <button data-do="zoom" class="circle" aria-label="Kamera wechseln"></button>
+      </div>
+      <div id="hint"></div>
+      <footer>
+        <button id="objective" class="glass"></button>
+        <button id="pulse" data-do="tap"><i data-icon="droplets"></i><span><b id="actionLabel">Wasser spalten</b><small id="yield"></small></span></button>
+        <button id="sea" data-panel="stats" class="glass"><i data-icon="waves"></i><span>Meeresspiegel<strong id="depth"></strong></span></button>
+      </footer>
+    </div>
+    <div id="float"></div>
+    <div id="shade" hidden></div>
+    <aside id="panel" role="dialog" aria-modal="true" aria-labelledby="title" hidden>
+      <div class="panel-top"><span id="panel-icon"></span><h2 id="title"></h2><button data-do="close" class="circle" data-icon="x" aria-label="Schließen"></button></div>
+      <div id="panel-content"></div>
+    </aside>
+    <div id="toast" role="status"></div>
+    <div id="rotate"><img alt="" src="./hydros.svg"><strong>HYDROS</strong><i data-icon="rotate-cw"></i><b>Bitte drehe dein Handy</b>Im Querformat hast du die ganze Welt im Blick.</div>
+  </main>
+  <input type="file" id="import" accept=".json,application/json" hidden>
+</body>
+</html>
