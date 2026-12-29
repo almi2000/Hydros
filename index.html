@@ -9,10 +9,10 @@
     <meta name="theme-color" content="#063457" />
     <title>HYDROS · Das versunkene Archipel</title>
     <link rel="icon" type="image/svg+xml" href="./hydros.svg" />
-    <script type="module" crossorigin src="./assets/index-ClcbFKCY.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-DH-02ftB.js">
-    <link rel="modulepreload" crossorigin href="./assets/gltf-LFXdEw8Z.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BiCNUv48.css">
+    <script type="module" crossorigin src="./assets/index-9QA5qTMI.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-_9lG4QhR.js">
+    <link rel="modulepreload" crossorigin href="./assets/gltf-DTzKdd-v.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D1kA6ohW.css">
   </head>
   <body>
     <main id="world">
@@ -47,6 +47,7 @@
         <button id="pulse" data-do="tap"><span id="useIcon"></span><b id="actionLabel"></b></button>
         <button id="cancel" data-do="cancel" class="glass" hidden>Abbrechen</button>
         <button id="recover" class="glass" data-do="recover" hidden></button>
+        <div id="rhythm" hidden><span><i></i><i></i><i></i></span><b></b><em></em></div>
         <div id="hint"></div>
         <nav id="nav" aria-label="Station">
           <button data-panel="directions"><i data-icon="map-pin"></i>Stationen<em></em></button>
@@ -67,6 +68,8 @@
         </div>
         <div id="panel-content"></div>
       </aside>
+      <div id="haul"></div>
+      <div id="prize" role="status" hidden><i></i><span><b></b><small></small></span></div>
       <div id="toast" role="status"></div>
       <div id="rotate">
         <img alt="" src="./hydros.svg" /><strong>HYDROS</strong><i data-icon="rotate-cw"></i
