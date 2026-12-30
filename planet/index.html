@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#063457" />
+    <title>HYDROS · Kleiner blauer Planet</title>
+    <link rel="icon" type="image/svg+xml" href="./hydros.svg" />
+    <script type="module" crossorigin src="./assets/index-DrZNade4.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-bLEFeUHN.js">
+    <link rel="modulepreload" crossorigin href="./assets/gltf-DKoh7UA3.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-honWdJEm.css">
+  </head>
+  <body>
+    <main id="world">
+      <canvas id="ocean" aria-label="HYDROS · Kugelplanet in Egoperspektive" role="img"></canvas>
+      <div id="vignette"></div>
+      <div id="hud">
+        <header>
+          <div id="resources" class="glass"></div>
+          <button id="compass" data-panel="map" aria-label="Seekarte">
+            <span id="heading"></span><b id="way"></b>
+          </button>
+          <div class="tools">
+            <button id="sea" data-panel="stats" class="glass">
+              <i data-icon="waves"></i><b id="depth"></b>
+            </button>
+            <button data-do="orbit" class="circle" aria-label="Planeten ansehen" data-icon="globe"></button>
+            <button
+              data-panel="settings"
+              class="circle"
+              aria-label="Einstellungen"
+              data-icon="settings"
+            ></button>
+          </div>
+        </header>
+        <button id="objective" class="glass"></button>
+        <div id="pad" aria-label="Laufen"><i></i></div>
+        <div id="target"></div>
+        <div id="context" hidden></div>
+        <button id="jump" data-do="jump" aria-label="Springen" class="circle">
+          <i data-icon="arrow-big-up"></i>
+        </button>
+        <button id="pulse" data-do="tap"><span id="useIcon"></span><b id="actionLabel"></b></button>
+        <button id="cancel" data-do="cancel" class="glass" hidden>Abbrechen</button>
+        <button id="recover" class="glass" data-do="recover" hidden></button>
+        <div id="rhythm" hidden>
+          <span><i></i><i></i><i></i></span><b></b><em></em>
+        </div>
+        <div id="hint"></div>
+        <nav id="nav" aria-label="Station">
+          <button data-panel="directions"><i data-icon="map-pin"></i>Stationen<em></em></button>
+          <button data-panel="stats"><i data-icon="chart-no-axes-column"></i>Bilanz</button>
+          <button data-panel="groves" id="grove-nav" hidden><i data-icon="flower-2"></i>Haine</button>
+          <button data-panel="book"><i data-icon="book-open"></i>Logbuch</button>
+        </nav>
+      </div>
+      <section id="orbit" hidden aria-label="Umlaufbahn">
+        <div class="rotate-globe"></div>
+        <div class="orb-copy">
+          <strong>HYDROS</strong><b></b><small></small><span>● &nbsp;Dein Standort</span>
+        </div>
+        <button data-do="land"><i data-icon="arrow-left-right"></i> Zurück</button>
+        <div class="orb-help">Wischen zum Drehen · Tippen für Wegpunkt</div>
+      </section>
+      <div id="loading">
+        <img src="./hydros.svg" alt="" /><strong>HYDROS</strong><span>Dein Planet entsteht …</span>
+      </div>
+      <div id="float"></div>
+      <div id="shade" hidden></div>
+      <aside id="panel" role="dialog" aria-modal="true" aria-labelledby="title" hidden>
+        <div class="panel-top">
+          <span id="panel-icon"></span>
+          <h2 id="title"></h2>
+          <button data-do="close" class="circle" data-icon="x" aria-label="Schließen"></button>
+        </div>
+        <div id="panel-content"></div>
+      </aside>
+      <div id="haul"></div>
+      <div id="prize" role="status" hidden>
+        <i></i><span><b></b><small></small></span>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="rotate">
+        <img alt="" src="./hydros.svg" /><strong>HYDROS</strong><i data-icon="rotate-cw"></i
+        ><b>Bitte drehe dein Handy</b>Im Querformat hast du die ganze Welt im Blick.
+      </div>
+    </main>
+    <input type="file" id="import" accept=".json,application/json" hidden />
+  </body>
+</html>
